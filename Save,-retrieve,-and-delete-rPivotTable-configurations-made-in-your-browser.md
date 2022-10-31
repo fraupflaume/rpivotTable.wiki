@@ -14,6 +14,12 @@ This uses `rPivotTable`s within RMarkdown.
 </div></div>
 
 
+![](https://i.stack.imgur.com/EAu2lm.png)
+
+![](https://i.stack.imgur.com/BziNlm.png) 
+
+![](https://i.stack.imgur.com/FKYMum.png) 
+
 
 
 ````
