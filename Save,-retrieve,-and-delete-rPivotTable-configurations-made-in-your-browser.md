@@ -12,6 +12,7 @@ This uses `rPivotTable`s within RMarkdown.
 <div style="display: flex; flex-direction: column;>
 
 ![](https://i.stack.imgur.com/EAu2lm.png)
+
 </div></div>
 
 ````
