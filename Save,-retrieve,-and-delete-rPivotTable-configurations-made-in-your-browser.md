@@ -4,17 +4,20 @@ This uses `rPivotTable`s within RMarkdown.
 
 <div style="display: flex; flex-direction: row; width: 80%;">
 
-![](https://i.stack.imgur.com/EAu2lm.png)
+<img src="https://i.stack.imgur.com/EAu2lm.png" />
 
 <div style="display: flex; flex-direction: column; width: 30%;">
+
+<img src="https://i.stack.imgur.com/BziNlm.png" />
+<img src="https://i.stack.imgur.com/FKYMum.png" />
+
+</div></div>
+
+![](https://i.stack.imgur.com/EAu2lm.png)
 
 ![](https://i.stack.imgur.com/BziNlm.png) 
 
 ![](https://i.stack.imgur.com/FKYMum.png) 
-
-</div>
-
-</div>
 
 
 ````
