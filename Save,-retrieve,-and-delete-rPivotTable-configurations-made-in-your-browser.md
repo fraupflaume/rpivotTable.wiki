@@ -3,6 +3,9 @@ Save, retrieve, and delete rPivotTable configurations made in your browser
 This uses `rPivotTable`s within RMarkdown.
 
 <div style="display: flex; flex-direction: row; width: 80%;">
+
+![](https://i.stack.imgur.com/EAu2lm.png)
+
 <div style="display: flex; flex-direction: column; width: 30%;">
 
 ![](https://i.stack.imgur.com/BziNlm.png) 
@@ -11,11 +14,6 @@ This uses `rPivotTable`s within RMarkdown.
 
 </div>
 
-<div style="display: flex; flex-direction: column; width: 30%;">
-
-![](https://i.stack.imgur.com/EAu2lm.png)
-
-</div>
 </div>
 
 
