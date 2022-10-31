@@ -8,12 +8,14 @@ This uses `rPivotTable`s within RMarkdown.
 
 [![https://i.stack.imgur.com/BziNl.png]][3]
 
-``---``
-``title: "testing rpivotTable cookie-ishness"``
-``author: "me"``
-``date: '2022-05-12'``
-``output: html_document``
-``---``
+```
+---
+title: "testing rpivotTable cookie-ishness"
+author: "me"
+date: '2022-05-12'
+output: html_document
+---
+```
 
 ````{r setup, include=FALSE}`
 `knitr::opts_chunk$set(echo = FALSE)`
