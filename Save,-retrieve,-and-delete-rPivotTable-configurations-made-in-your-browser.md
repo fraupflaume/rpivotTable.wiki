@@ -9,11 +9,16 @@ This uses `rPivotTable`s within RMarkdown.
 
 ![](https://i.stack.imgur.com/FKYMum.png) 
 
+</div>
+
 <div style="display: flex; flex-direction: column;>
 
 ![](https://i.stack.imgur.com/EAu2lm.png)
 
-</div></div>
+</div>
+
+</div>
+
 
 ````
 ---
