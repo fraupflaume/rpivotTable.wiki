@@ -9,6 +9,7 @@ This uses `rPivotTable`s within RMarkdown.
 <div style="display: flex; flex-direction: column; width: 30%;">
 
 <img src="https://i.stack.imgur.com/BziNlm.png" />
+
 <img src="https://i.stack.imgur.com/FKYMum.png" />
 
 </div></div>
