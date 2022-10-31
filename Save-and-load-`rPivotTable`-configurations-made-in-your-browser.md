@@ -1,7 +1,7 @@
 This combines RMarkdown and `rPivotTable`.
 
 
-![](https://i.stack.imgur.com/58tpZ.png) ![](https://i.stack.imgur.com/3L6Mg.png)
+![](https://i.stack.imgur.com/58tpZm.png) ![](https://i.stack.imgur.com/3L6Mgm.png)
 
 
 ````
