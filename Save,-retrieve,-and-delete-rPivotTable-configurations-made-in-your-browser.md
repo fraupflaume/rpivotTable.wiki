@@ -11,7 +11,7 @@ This uses `rPivotTable`s within RMarkdown.
 
 </div>
 
-<div style="width: 30%;">
+<div style="display: flex; flex-direction: column; width: 30%;">
 
 ![](https://i.stack.imgur.com/EAu2lm.png)
 
