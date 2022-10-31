@@ -2,11 +2,11 @@ Save, retrieve, and delete rPivotTable configurations made in your browser
 
 This uses `rPivotTable`s within RMarkdown.
 
-![](https://i.stack.imgur.com/FKYMu.png)
+![](https://i.stack.imgur.com/FKYMum.png)
 
-![](https://i.stack.imgur.com/EAu2l.png)
+![](https://i.stack.imgur.com/EAu2lm.png)
 
-![](https://i.stack.imgur.com/BziNl.png)
+![](https://i.stack.imgur.com/BziNlm.png)
 
 ````
 ---
